@@ -1,0 +1,14 @@
+# Dependencies & build outputs
+node_modules/
+dist/
+
+# Environment variables & secrets
+.env
+.env.local
+.env.*.local
+
+# Tooling & temporary artifacts
+.playwright-cli/
+.aistudio/
+*.log
+.DS_Store
